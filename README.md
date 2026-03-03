@@ -38,4 +38,4 @@ docker-compose down
 - GET /payments/{id}
 
 ## Screenshots
-See the `screenshots` folder for Docker and Postman evidence.
+See the `Evidence` folder for Docker and Postman evidence.
